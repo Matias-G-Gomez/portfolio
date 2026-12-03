@@ -1,12 +1,12 @@
 
 export const profile = {
   name: 'Matías Germán Gómez',
-  role: 'Desarrollador de Software Trainee',
-  focus: 'Full stack y backend con React, Node.js, Java y Python',
+  role: 'Desarrollador Full Stack Jr.',
+  focus: 'Full stack y backend con React, Node.js, Java y Spring Boot',
   location: 'Quilmes, Buenos Aires, Argentina',
   summary: [
     'Soy estudiante avanzado de la Tecnicatura en Desarrollo de Software en UADE y curso en paralelo la Licenciatura en Gestión de Tecnología de la Información. Desarrollé proyectos full stack y backend con APIs REST, autenticación con JWT, bases de datos SQL y NoSQL, Git y Docker.',
-    'Busco mi primera posición como Desarrollador Trainee o Junior para aportar código prolijo y mantenible, aprender de equipos con experiencia y seguir creciendo en el área de IT. Me apropio de mis desafíos, aprendo rápido y disfruto trabajar en equipo.',
+    'Busco sumarme como Desarrollador Junior a un equipo de desarrollo para aportar código prolijo y mantenible y crecer junto a profesionales con experiencia. Me apropio de mis desafíos, aprendo rápido y disfruto trabajar en equipo.',
   ],
   email: 'matiasggomez2001@gmail.com',
   github: 'https://github.com/Matias-G-Gomez',
