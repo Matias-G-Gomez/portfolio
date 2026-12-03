@@ -2,7 +2,7 @@ import Section from './Section.jsx'
 import Reveal from './Reveal.jsx'
 import { projects } from '../data/portfolio.js'
 
-function ProjectLinks({ demo, repo }) {
+function ProjectLinks({ demo, demoLabel, repo }) {
   return (
     <div className="flex flex-wrap gap-3">
       {demo && (
@@ -12,7 +12,7 @@ function ProjectLinks({ demo, repo }) {
           rel="noreferrer"
           className="rounded-lg bg-accent px-4 py-2 text-sm font-medium text-paper transition-opacity hover:opacity-90"
         >
-          Ver demo
+          {demoLabel || 'Ver demo'}
         </a>
       )}
       <a
@@ -50,7 +50,7 @@ export default function Projects() {
               ))}
             </ul>
             <div className="mt-5">
-              <ProjectLinks demo={p.demo} repo={p.repo} />
+              <ProjectLinks demo={p.demo} demoLabel={p.demoLabel} repo={p.repo} />
             </div>
             {p.image && (
               <a

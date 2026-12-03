@@ -20,13 +20,13 @@ export const profile = {
 export const projects = [
   {
     title: 'EstoyBien, app de detección de caídas',
-    status: 'En desarrollo',
     description:
-      'Proyecto en equipo: app Android para adultos mayores y personas con movilidad reducida que detecta caídas y alerta a contactos de emergencia.',
-    stack: ['Kotlin', 'Android'],
+      'App Android para adultos mayores y personas con movilidad reducida. Detecta caídas con el acelerómetro y el giroscopio, incluso con la app cerrada, y pregunta "¿Estás bien?". Si la persona no responde o pide ayuda, avisa sola a sus contactos de emergencia por SMS y llamada con la ubicación, sin depender de internet. Proyecto en equipo de 3, donde me encargué de la arquitectura (MVVM, casos de uso e inyección de dependencias con Hilt), la interfaz y la integración. Tiene 211 tests unitarios, tests de UI, CI con GitHub Actions y pruebas en un celular real.',
+    stack: ['Kotlin', 'Jetpack Compose', 'MVVM', 'Hilt', 'Room', 'Coroutines', 'JUnit', 'GitHub Actions'],
     repo: 'https://github.com/Matias-G-Gomez/estoybien-app',
-    demo: '',
-    image: '',
+    demo: 'https://github.com/Matias-G-Gomez/estoybien-app/releases/latest',
+    demoLabel: 'Descargar APK',
+    image: '/projects/estoybien/pantallas.jpg',
   },
   {
     title: 'Plataforma de Datos Multimodelo',
