@@ -96,7 +96,7 @@ export const education = [
   {
     degree: 'Licenciatura en Gestión de Tecnología de la Información',
     school: 'UADE',
-    progress: 63,
+    progress: 65,
     detail: 'En curso',
   },
 ]
