@@ -21,13 +21,13 @@ export default function Education() {
                 aria-valuenow={e.progress}
                 aria-valuemin={0}
                 aria-valuemax={100}
-                aria-label={`${e.progress}% de la carrera aprobada`}
+                aria-label={e.status || `${e.progress}% de la carrera aprobada`}
               >
                 <div className="h-full" style={{ width: `${e.progress}%` }}>
                   <div className="bar h-full rounded-full bg-accent" />
                 </div>
               </div>
-              <span className="w-28 text-right text-sm font-medium text-ink">{e.progress}% aprobado</span>
+              <span className="w-28 text-right text-sm font-medium text-ink">{e.status || `${e.progress}% aprobado`}</span>
             </div>
           </Reveal>
         ))}

@@ -5,7 +5,7 @@ export const profile = {
   focus: 'Full stack y backend con React, Node.js, Java y Spring Boot',
   location: 'Quilmes, Buenos Aires, Argentina',
   summary: [
-    'Soy estudiante avanzado de la Tecnicatura en Desarrollo de Software en UADE y curso en paralelo la Licenciatura en Gestión de Tecnología de la Información. Desarrollé proyectos full stack y backend con APIs REST, autenticación con JWT, bases de datos SQL y NoSQL, Git y Docker.',
+    'Soy Técnico Universitario en Desarrollo de Software (UADE, 2026) y curso la Licenciatura en Gestión de Tecnología de la Información. Desarrollé proyectos full stack, backend y mobile con APIs REST, autenticación con JWT, bases de datos SQL y NoSQL, tests automatizados, Git y Docker.',
     'Busco sumarme como Desarrollador Junior a un equipo de desarrollo para aportar código prolijo y mantenible y crecer junto a profesionales con experiencia. Me apropio de mis desafíos, aprendo rápido y disfruto trabajar en equipo.',
   ],
   email: 'matiasggomez2001@gmail.com',
@@ -87,10 +87,11 @@ export const experience = [
 
 export const education = [
   {
-    degree: 'Tecnicatura en Desarrollo de Software',
+    degree: 'Técnico Universitario en Desarrollo de Software',
     school: 'UADE',
-    progress: 95,
-    detail: 'Egreso previsto en 2026',
+    progress: 100,
+    status: 'Egresado',
+    detail: 'Diciembre 2026 · Título en trámite',
   },
   {
     degree: 'Licenciatura en Gestión de Tecnología de la Información',
@@ -105,8 +106,9 @@ export const skills = [
   { group: 'Frontend', items: ['React', 'HTML', 'CSS', 'Tailwind CSS', 'Vite'] },
   { group: 'Backend', items: ['Node.js', 'Express', 'Spring Boot', 'APIs REST', 'JWT'] },
   { group: 'Bases de datos', items: ['PostgreSQL', 'MySQL', 'SQL Server', 'MongoDB', 'Redis', 'Neo4j', 'Cassandra'] },
-  { group: 'Herramientas', items: ['Git', 'GitHub', 'Docker', 'Postman', 'Jira', 'VS Code', 'IntelliJ IDEA'] },
-  { group: 'Datos y calidad', items: ['Apache Spark', 'Jupyter', 'Testing manual', 'Validación funcional'] },
+  { group: 'Mobile', items: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt'] },
+  { group: 'Herramientas', items: ['Git', 'GitHub', 'GitHub Actions', 'Docker', 'Postman', 'Jira', 'VS Code', 'IntelliJ IDEA'] },
+  { group: 'Datos y calidad', items: ['Apache Spark', 'Jupyter', 'JUnit', 'Testing manual', 'Validación funcional'] },
 ]
 
 export const certifications = [
